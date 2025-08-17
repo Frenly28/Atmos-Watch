@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #0a0a0a;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(circle at center, #1f1f1f, #000);
+  border-radius: 50%;
+  padding: 20px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 0 30px rgba(0, 209, 255, 0.1);
+  position: relative;
+}
+
+.app-title {
+  text-align: center;
+  font-size: 1.6rem;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  background: linear-gradient(90deg, #00d1ff, #00ffaa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 10px rgba(0, 209, 255, 0.6),
+    0 0 14px rgba(0, 255, 170, 0.4);
+  margin-bottom: 15px;
+}
+
+.weather-container {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+}
+
+.temperature p {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #00d1ff;
+  margin-bottom: 5px;
+}
+
+.time_location p {
+  font-size: 1rem;
+  color: #cccccc;
+  margin: 2px 0;
+}
+
+.weather_icon img {
+  width: 70px;
+  height: 70px;
+  margin: 8px 0;
+}
+
+.weather_status p {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #f0f0f0;
+  margin: 5px 0 20px 0;
+}
+
+nav form {
+  display: flex;
+  gap: 6px;
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 85%;
+}
+
+.search_field {
+  flex: 1;
+  padding: 6px 10px;
+  border-radius: 12px;
+  border: none;
+  font-size: 0.95rem;
+  background-color: #2a2a2a;
+  color: #ffffff;
+}
+
+button {
+  padding: 6px 12px;
+  background-color: #00d1ff;
+  color: #000;
+  border: none;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #00aacc;
+  transform: translateY(-2px);
+}
